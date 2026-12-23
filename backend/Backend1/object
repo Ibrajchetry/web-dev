@@ -1,0 +1,44 @@
+// let obj = {
+//   Name : "Ibraj chetry",
+//   Class : 12
+// };    
+// console.log(obj.Name)    // access fron object
+// console.log(obj.Class)
+// obj.Class=13;   // modify the object
+
+
+// Object.freeze(obj);
+// obj.Class=13;
+// As the object is freeze so you cannot modify
+// console.log(obj.Class);
+
+
+
+// function
+
+
+// let arr = [1,2,3,4,5];
+// console.log(arr.length);
+
+// function abcd(a,b,c){      // No. of parameter is no. of length in js because js treated func as Object
+//   return 12;
+// }
+// console.log( abcd.length);
+// let value = abcd();
+// console.log(value);
+
+
+
+
+
+
+
+
+// async js coding
+
+// line by line code chale isey kahte hai synchronous
+// jo bhi code async nature ka ho , usey side stack mein bhej do and agle code ko  chalao jp bhi sync nature ka ho 
+// jab bhi saare syn code chal jaaye , tab check karo ki async code complete hua ya nahi and agar wo complete hau
+//ya nahi and agar wo complete hua ho to usey main stack main laao and chala o
+
+

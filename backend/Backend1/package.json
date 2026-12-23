@@ -1,0 +1,16 @@
+{
+  "name": "practice",
+  "version": "1.0.0",
+  "main": "node.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Ibraj chetry",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "accessibility": "^6.1.0",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.22.0"
+  }
+}

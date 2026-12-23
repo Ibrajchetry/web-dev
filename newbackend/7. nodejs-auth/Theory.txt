@@ -1,0 +1,12 @@
+server.js(main file)  
+-> .env(you can write  sensitive variable that can be use while building application) 
+ -> db.js (create the database connection then export to main file) 
+  -> server.js(connect to database using that module import from database)
+
+-> User.js(we have create a model(Userschema))
+-> controller->auth-controller.js(create blueprint of login and register page)
+->rotues->auth-rotues(create all routes and map to controller)
+-> map sever.js to routes
+
+
+->In auth.controller(write logic of register and logic)
